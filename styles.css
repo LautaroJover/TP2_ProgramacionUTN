@@ -48,3 +48,8 @@ button {
 .caja:hover {
   background-color: var(--hover);
 }
+
+.activo {
+  border: 3px solid var(--accent);
+  background-color: var(--hover);
+}
