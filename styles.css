@@ -1,6 +1,7 @@
+/* Variables para los colores como buena practica, para facilitar cambios futuros y mantener la consistencia en el diseño. */
 :root {
   --bg: #0d1117;
-  --sidebar: #161b22;
+  --color-de-caja: #161b22;
   --text: #c9d1d9;
   --accent: #58a6ff;
   --hover: #21262d;
@@ -30,12 +31,12 @@ button {
   border: none;
   padding: 10px 15px; 
   margin: 15px 5px;
-  cursor: pointer;
+  /* cursor: pointer; //Al no encontrarse en los apuntes decidi revertirlo */
   font-weight: bold;
 }
 
 .caja {
-  background-color: var(--sidebar);
+  background-color: var(--color-de-caja);
   border: 1px solid var(--accent); 
   padding: 16px;
   margin: 10px;
